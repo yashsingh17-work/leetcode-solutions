@@ -24,7 +24,3 @@ This repository contains my solutions to LeetCode problems written in Python as 
 ## Language
 
 - Python
-
-Create the folder structure.
-Make your first Git commit.
-Push it to GitHub so your profile has its first repository. 🚀
